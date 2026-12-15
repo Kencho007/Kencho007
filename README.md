@@ -27,7 +27,6 @@
 **Currently Learning**<br>
 ![Python](./assets/python.svg) ![Bash](./assets/gnubash.svg) ![Linux](./assets/linux.svg) ![Cybersecurity](./assets/security.svg) ![Ethical Hacking](./assets/ethical-hacking.svg) ![Penetration Testing](./assets/penetration-testing.svg) ![Web Security](./assets/web-security.svg) ![Network Security](./assets/network-security.svg) ![OSINT](./assets/osint.svg) ![Reverse Engineering](./assets/reverse-engineering.svg) ![Malware Analysis](./assets/malware-analysis.svg) ![Digital Forensics](./assets/digital-forensics.svg) ![Cryptography](./assets/cryptography.svg)
 
-🛡️ **Fair play** · Soft Check / Cheat Hunter · I review suspicious gameplay.  
 🧬 **Biology × code** · I’m interested in biotechnology and want to build software that makes everyday work easier for life scientists and healthcare professionals.
 
 **Languages** · ![](./assets/flag-ge.svg)&nbsp;Georgian (native) · ![](./assets/flag-gb.svg)&nbsp;English (upper-intermediate) · ![](./assets/flag-ru.svg)&nbsp;Russian (upper-intermediate) · ![](./assets/flag-de.svg)&nbsp;German (basic)
